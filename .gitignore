@@ -1,0 +1,30 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Large/reference assets kept outside the new project history.
+TS_CVD_MM_Data/
+Paper/
+Flame/
+Flame/data/data_process/output/
+Flame/data/save_embedding/
+Flame/data/saved_embedding/**/*.pkl
+Models/
+
+# Generated research artifacts and model outputs.
+CVD_DrugRec_Data/
+outputs/
+checkpoints/
+*.joblib
+*.pkl
+*.pt
+*.bin
+
+# Local envs.
+.env
+.venv/
+venv/
